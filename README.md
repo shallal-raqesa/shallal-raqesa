@@ -33,8 +33,8 @@
 
 <br>
 
-<a href="https://itsritsu.atabook.org/"><img align="middle" src="https://cdn.corenexis.com/f/IJof3F4Z.png" width="150" alt="Atabook" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://itsritsu.straw.page/"><img align="middle" src="https://cdn.corenexis.com/f/kw9tgM9h.png" width="150" alt="Strawpage" /></a>
+<a href="https://itsritsu.atabook.org/"><img align="middle" src="https://cdn.corenexis.com/f/IJof3F4Z.png" width="120" alt="Atabook" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://itsritsu.straw.page/"><img align="middle" src="https://cdn.corenexis.com/f/kw9tgM9h.png" width="120" alt="Strawpage" /></a>
 
 <br>
 
