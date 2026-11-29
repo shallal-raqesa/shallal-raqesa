@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="https://cdn.corenexis.com/f/4i0Bk1cu.png" width="1500" alt="header decoration" />
+  <img src="https://cdn.corenexis.com/f/kibltfRc.png" width="800" alt="header decoration" />
 </p>
 
 <p align="center">
@@ -16,7 +16,8 @@
 
 <br>
   
-<img width="1500" height="500" alt="ไม่มีชื่อ 77_20261102221956" src="https://github.com/user-attachments/assets/c596acab-d366-4247-a8fe-a669ac0b3628" />
+<p align="center">
+  <img src="https://cdn.corenexis.com/f/ZYDeF8Zu.png" width="500" alt="header decoration" /
 
 <br>
 
@@ -29,5 +30,5 @@
 </div>
 
 <p align="center">
-  <img src="https://cdn.corenexis.com/f/KXdz9z8c.png" width="1500" alt="header decoration" />
+  <img src="https://cdn.corenexis.com/f/gOmE0qWY.png" width="800" alt="header decoration" />
 </p>
