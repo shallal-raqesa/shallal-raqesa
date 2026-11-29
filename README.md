@@ -7,9 +7,9 @@
 
 <p align="center">
 
-<a href="https://itsritsu.atabook.org/"><img align="middle" src="https://cdn.corenexis.com/f/jdgVvBGg.png" width="100" alt="Atabook" /></a>&nbsp;&nbsp;
-‧₊˚ ⋅ <img align="middle" src="https://komarev.com/ghpvc/?username=vainel-ganezza&label=lotuses&color=638eb7" alt="flowers" /> ‧₊˚ ⋅&nbsp;&nbsp;
-<a href="https://itsritsu.straw.page/"><img align="middle" src="https://cdn.corenexis.com/f/kMxgMHSH.png" width="100" alt="Strawpage" /></a>
+<a href="https://itsritsu.atabook.org/"><img align="middle" src="https://cdn.corenexis.com/f/IJof3F4Z.png" width="100" alt="Atabook" /></a>&nbsp;&nbsp;
+‧₊˚ ⋅ <img align="middle" src="https://komarev.com/ghpvc/?username=vainel-ganezza&label=ripples&color=638eb7" alt="ripples" /> ‧₊˚ ⋅&nbsp;&nbsp;
+<a href="https://itsritsu.straw.page/"><img align="middle" src="https://cdn.corenexis.com/f/kw9tgM9h.png" width="100" alt="Strawpage" /></a>
 
 </p>
 
