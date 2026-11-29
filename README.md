@@ -7,9 +7,15 @@
 
 <p align="center">
 
-<a href="https://itsritsu.atabook.org/"><img align="middle" src="https://cdn.corenexis.com/f/IJof3F4Z.png" width="100" alt="Atabook" /></a>&nbsp;&nbsp;
-‧₊˚ ⋅ <img align="middle" src="https://komarev.com/ghpvc/?username=vainel-ganezza&label=ripples&color=638eb7" alt="ripples" /> ‧₊˚ ⋅&nbsp;&nbsp;
-<a href="https://itsritsu.straw.page/"><img align="middle" src="https://cdn.corenexis.com/f/kw9tgM9h.png" width="100" alt="Strawpage" /></a>
+<br>
+
+<br>
+
+‧₊˚ ⋅ <img align="middle" src="https://komarev.com/ghpvc/?username=vainel-ganezza&label=ripples&color=638eb7" alt="ripples" /> ⋅ ˚₊‧
+
+<br>
+
+<br>
 
 </p>
 
@@ -18,6 +24,19 @@
   
 <p align="center">
   <img src="https://cdn.corenexis.com/f/EvKcewet.png" width="400" alt="header decoration" /
+
+<br>
+
+<br>
+
+<p align="center">
+
+<br>
+
+<br>
+
+<a href="https://itsritsu.atabook.org/"><img align="middle" src="https://cdn.corenexis.com/f/IJof3F4Z.png" width="150" alt="Atabook" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://itsritsu.straw.page/"><img align="middle" src="https://cdn.corenexis.com/f/kw9tgM9h.png" width="150" alt="Strawpage" /></a>
 
 <br>
 
