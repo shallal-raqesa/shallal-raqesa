@@ -11,7 +11,7 @@
 
 <br>
 
-‧₊˚ ⋅ <img align="middle" src="https://komarev.com/ghpvc/?username=vainel-ganezza&label=ripples&color=638eb7" alt="ripples" /> ⋅ ˚₊‧
+‧₊˚ ⋅ <img align="middle" src="https://komarev.com/ghpvc/?username=vainel-ganezza&label=ripples&color=8db3c4" alt="ripples" /> ⋅ ˚₊‧
 
 <br>
 
